@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>akinmodiro timilehin | Web Creation Specialist</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; min-height: 100vh; background: #fafafa; color: #333; }
+    a { color: #1a73e8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    
+    /* Header */
+    header { background: #fff; border-bottom: 1px solid #ddd; position: fixed; width: 100%; top: 0; z-index: 100; }
+    .navbar { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.5rem; font-weight: bold; color: #333; }
+    .nav-links a { margin-left: 2rem; font-weight: 500; }
+    @media (max-width: 600px) { .nav-links { display: none; } } /* Mobile: hide links or simplify */
+    
+    /* Hero Section */
+    .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; min-height: 100vh; display: flex; align-items: center; padding: 8rem 2rem 2rem; text-align: center; }
+    .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.5rem; max-width: 800px; margin: 0 auto 2rem; line-height: 1.6; }
+    .btn { display: inline-block; background: white; color: #667eea; padding: 0.8rem 2rem; border-radius: 4px; font-weight: bold; margin-top: 1rem; }
+    .btn:hover { background: #e2e8f0; color: #333; }
+    
+    /* Sections */
+    .section { max-width: 1200px; margin: 4rem auto; padding: 0 2rem; }
+    .section h2 { font-size: 2rem; margin-bottom: 1.5rem; color: #333; border-bottom: 2px solid #eee; padding-bottom: 0.5rem; }
+    .card { background: white; margin: 2rem 0; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+    .tech-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+    .tag { background: #e2e8f0; padding: 0.3rem 0.8rem; border-radius: 4px; font-size: 0.85rem; color: #4a5568; }
+    
+    /* Footer */
+    footer { max-width: 1200px; margin: 4rem auto 0; padding: 2rem 0; text-align: center; color: #888; font-size: 0.9rem; border-top: 1px solid #ddd; }
+    
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1.2rem; }
+      .navbar { flex-direction: column; padding: 1rem; }
+      .nav-links { margin-top: 1rem; width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">akinmodiro timilehin</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>  
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>akinmodiro timilehin</h1>
+    <p>Web Creation Specialist helping businesses establish a strong online presence through custom websites and web applications.</p>
+    <a href="#about" class="btn">Learn More</a>
+  </section>
+
+  <!-- About Section -->
+  <main>
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>I specialize in building responsive, modern websites and web applications that help businesses establish a strong online presence. With expertise in [your main technologies - e.g., HTML5, CSS3, JavaScript, React], I create sites that look great, perform well, and provide excellent user experiences.</p>
+        <p>I believe good web design combines aesthetics with functionality—beautiful sites that are fast, accessible, and easy to maintain.</p>
+        <p>When I'm not coding, I'm [a personal touch - e.g., reading, hiking, or learning new frameworks].</p>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <h2>Services</h2>
+      <div class="card">
+        <ul>
+          <li><span class="tag">HTML5 & CSS3</span> Responsive websites</li>
+          <li><span class="tag">WordPress</span> Custom themes & plugins</li>
+          <li><span class="tag">Shopify</span> E-commerce stores</li>
+          <li><span class="tag">React</span> Web applications</li>
+          <li><span class="tag">UI/UX Design</span> Modern interfaces</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section" id="portfolio">
+      <h2>Featured Projects</h2>
+      <div class="card">
+        <p>I've built websites and applications for clients across various industries. Here are a few examples:</p>
+        <div class="tech-tags">
+          <span class="tag">WordPress</span>
+          <span class="tag">E-commerce</span>
+          <span class="tag">Responsive</span>
+        </div>
+        <p><em>"Available on request - full case studies with results upon hire"</em></p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <h2>Let's Work Together</h2>
+      <div class="card">
+        <p>Have a web project in mind? I'd love to discuss how I can help.</p>
+        <p>Email: <a href="mailto:michaeltimilehi87@domain.com">michaeltimilehi87@domain.com</a></p>
+        <p>Or message me through Upwork to start a conversation.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026akinmodiro timilehin. Built with HTML5 & CSS3.</p>
+  </footer>
+</body>
+</html>
